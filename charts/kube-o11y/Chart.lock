@@ -1,0 +1,12 @@
+dependencies:
+- name: grafana
+  repository: https://grafana-community.github.io/helm-charts
+  version: 11.1.0
+- name: loki
+  repository: https://grafana.github.io/helm-charts
+  version: 6.52.0
+- name: opentelemetry-kube-stack
+  repository: https://open-telemetry.github.io/opentelemetry-helm-charts
+  version: 0.13.1
+digest: sha256:1b66fd49ee55af0b9a061624b92d2d979d5783d89aa768eca924c926d476f09d
+generated: "2026-02-11T20:36:19.410797+05:30"

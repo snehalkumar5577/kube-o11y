@@ -1,0 +1,24 @@
+apiVersion: v2
+name: kube-o11y
+description: Opinionated observability platform bundling Grafana, Loki, Tempo, Prometheus, and OpenTelemetry with built-in alerts, dashboards, and recording rules
+type: application
+version: 0.1.0
+appVersion: "1.0"
+
+dependencies:
+  - name: grafana
+    version: 11.1.0
+    repository: https://grafana-community.github.io/helm-charts
+    condition: grafana.enabled
+
+  - name: loki
+    version: 6.53.0
+    repository: https://grafana.github.io/helm-charts
+    alias: loki
+    condition: loki.enabled
+
+  - name: opentelemetry-kube-stack
+    version: 0.13.1
+    repository: https://open-telemetry.github.io/opentelemetry-helm-charts
+    alias: opentelemetry-kube-stack
+    condition: opentelemetry-kube-stack.enabled
